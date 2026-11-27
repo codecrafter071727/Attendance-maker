@@ -1,0 +1,47 @@
+# Dependencies & caches
+node_modules/
+.expo/
+.kotlin/
+.next/
+dist/
+web-build/
+*.tsbuildinfo
+expo-env.d.ts
+
+# Native build outputs
+**/android/build/
+**/ios/build/
+app/android/
+app/ios/
+modules/**/android/build/
+modules/**/build/
+
+# Secrets
+.env
+.env.local
+.env*.local
+*.pem
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# ML weights (download locally — GitHub 100MB limit)
+*.onnx
+
+# Tooling / OS
+.DS_Store
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+gradle-*.zip
+*.bin.zip
+
+# Nested repo metadata (this monorepo is the source of truth)
+app/.git/
+backend/.git/
+
+# Nested git backups (do not commit)
+**/.git.bak/
