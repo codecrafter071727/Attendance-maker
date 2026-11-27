@@ -1,0 +1,41 @@
+# Used by EAS from the monorepo git root. Keep app ONNX models (do not ignore *.onnx).
+
+# Backend is deployed separately on Vercel
+backend/
+
+# Dependencies / caches
+**/node_modules/
+**/.expo/
+**/dist/
+**/web-build/
+**/.next/
+**/.kotlin/
+
+# Native generated
+app/android/
+app/ios/
+**/modules/**/android/build/
+**/modules/**/build/
+
+# Secrets / local
+**/.env
+**/.env.local
+**/.env*.local
+**/.vercel/
+
+# Tooling
+**/.DS_Store
+**/*.tsbuildinfo
+**/.git.bak/
+app/.git.bak/
+backend/.git.bak/
+gradle-*.zip
+*.bin.zip
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Docs noise (optional)
+RAHUL-malware-check-guide.md

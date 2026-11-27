@@ -17,8 +17,6 @@ modules/**/android/build/
 modules/**/build/
 
 # Secrets
-.env
-.env.local
 .env*.local
 *.pem
 *.jks
@@ -45,3 +43,4 @@ backend/.git/
 
 # Nested git backups (do not commit)
 **/.git.bak/
+config.bat
