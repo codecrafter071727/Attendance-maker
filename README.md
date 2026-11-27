@@ -70,6 +70,9 @@ npm start
 
 Or deploy the `backend/` folder to Vercel / any Node host. Set the same env vars on the host. After deploy, point the mobile app at the public URL.
 
+**Live production:** [https://attendance-maker-backend.vercel.app](https://attendance-maker-backend.vercel.app)  
+Admin login: `/login` · Health: [`/api/health`](https://attendance-maker-backend.vercel.app/api/health)
+
 ---
 
 ## Mobile app setup
